@@ -1,3 +1,14 @@
+# Assignment 4: Multiplayer Scene
+[Video demo (with setup instructions)](https://www.youtube.com/watch?v=Nv_WUp-UvYI)
+
+Setup instructions for playing with 2 instances on 1 device:
+- Open the mutliplaye scene in Assets > Scenes > Multiplayer
+- Enable the second game instance in the Unity menu bar: Window > Multiplayer > Multiplayer Play Mode
+- Check the box beside Player 2 and wait for it to activate.
+- Press play on the scene.
+- First press host on the instance you would like to host and then press client on the other instance.
+- Play the game.
+
 # FSM explanation
 [Showcase video link](https://www.youtube.com/watch?v=poX3BPjWwkE)
 ## State 1: Attack state (starting state)
