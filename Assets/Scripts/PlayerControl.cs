@@ -38,14 +38,14 @@ public class PlayerControl : MonoBehaviour
         }
 
         // Toggle camera view:
-            // pressing 'S' changes to second person
-            if (Input.GetKeyDown(KeyCode.S))
+            // pressing 'C' changes to second person
+            if (Input.GetKeyDown(KeyCode.C))
             {
                 cam.transform.localPosition = new Vector3(0, 2.2f, 7.5f);
                 cam.transform.localRotation = Quaternion.Euler(10, 180, 0);
             }
-            // Releasing 'S' returns back to 3rd person
-            if (Input.GetKeyUp(KeyCode.S))
+            // Releasing 'C' returns back to 3rd person
+            if (Input.GetKeyUp(KeyCode.C))
             {
                 cam.transform.localPosition = new Vector3(0, 2.2f, -7.5f);
                 cam.transform.localRotation = Quaternion.Euler(10, 0, 0);
@@ -53,11 +53,11 @@ public class PlayerControl : MonoBehaviour
 
         // MOVEMENT CONTROLS:
         // Plane constantly moves fowards (can tell direction based on x,y rotation)
-        // While "SHIFT" is being held down: Micro aim adjustments moving x,y rotation at 1/6 turn speed
-        // Without "SHIFT": Player can turn much faster but can only change x,z rotation
+        // While "X" is being held down: Micro aim adjustments moving x,y rotation at 1/6 turn speed
+        // Without "X": Player can turn much faster but can only change x,z rotation
         if (crashed == 0)
         {
-            if (Input.GetKey(KeyCode.LeftShift))
+            if (Input.GetKey(KeyCode.X))
             {
                 if (Input.GetKey(KeyCode.UpArrow) && !Input.GetKey(KeyCode.DownArrow))
                 {
